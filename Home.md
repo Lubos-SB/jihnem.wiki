@@ -4,7 +4,7 @@
 >Please read the [official announcement](https://www.archimatetool.com/blog/2018/07/02/jarchi/) for more information about binary distribution and licensing.
 
 ## Table of contents
-* [[Quick Start|jArchi-Quick-Start]]
+* [[A Standard Frame of Reference for Hospitals|jArchi-Quick-Start]]
 * [[API Overview|jArchi-API-Overview]]
 * API Documentation
   * [[jArchi Collection]]
